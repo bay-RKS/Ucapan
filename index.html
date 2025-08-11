@@ -1,0 +1,55 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+     />
+ </head>
+    <body style="background-image: url(https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=736&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);" 
+    class="flex justify-center h-screen items-center">
+     <div 
+        class="bg-white border px-12 py-6 border-4 border-pink-300 shadow-lg shadow-pink-300 rounded-xl text-center animate__animated animate__backInDown margin m-8 w-110" id="kartu"
+     
+     >
+        <h1 class="text-2xl text-blue-500 font-bold">Happy Birthday</h1>
+        <h1 class="text-4xl text-pink-500 font-bold animate__animated animate__pulse animate__infinite">Yasmine Nur Anisa</h1>
+        <button class="p-2 bg-blue-600 text-white rounded mt-5 hover:bg-blue-900 transition ease-in animate__animated animate__delay-1s animate__tada" onclick="ubahKartu()">Klik Disini
+        </button>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+    <script>
+      confetti({
+        particleCount: 100,
+        spread: 70,
+        origin: { y: 0.6 },
+      });
+      let kartu = document.getElementById("kartu");
+      function ubahKartu(){
+        kartu.innerHTML = ` <h1 class="font-semibold text-wrap animate__animated animate__zoomIn">
+    Selamat Ulang Tahun Yasmine ... 🥳🥳🥳
+    Semoga sehat selalu, rezeki lancar, segala yg diimpikan jadi kenyataan. 🎉
+    Semoga bisa seru-seruan terus yas, tetep jadi anomali jangan jago dulu yas..!! 🤣
+    Bahagia terus yas dan semoga segera dipertemukan dengan jodohnya. 🤲🏻 🎂</h1>
+    <h3 class="mt-3 animate__animated animate__fadeIn">
+        - Dari : Bayu Rakasiwi-
+    </h3>
+    <button 
+        class="p-2 bg-slate-600 text-white rounded mt-6 hover:bg-slate-900      transition ease-in animate__animated animate__delay-1s animate__tada" onclick="refresh()"
+        >
+        Tutup
+    </button>
+    `;
+      }
+        function refresh(){
+        location.reload();
+      }
+    </script>
+    
+    </body>
+ </html>
